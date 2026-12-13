@@ -43,10 +43,29 @@
 # x**=5
 # print(x)
 # 
-import math
-x=23.4567866
-print(round(x,2))
-print(math.floor(x))
-print(math.ceil(x))
-print(math.trunc(x))
-print(int(x))
+# import math
+# x=23.4567866
+# print(round(x,2))
+# print(math.floor(x))
+# print(math.ceil(x))
+# print(math.trunc(x))
+# print(int(x))
+
+# ramdom number generation
+import random
+print(random.random())#0.0 to 1.0
+print(random.randint(1,100))#1 to 100
+if random.randint(1,100)%2==0:#chenk weather the number is even or odd
+    print("even")
+else:
+    print("odd")
+
+# validation of number
+# x=7.0
+# print(x.is_integer())
+# y=7.6
+# print(y.is_integer())
+
+# x=70
+# # print(isinstance(x,int))
+# print(isinstance(x,float))
