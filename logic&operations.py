@@ -34,6 +34,20 @@
 # print(18<=age<=65)
 
 # and  & or
-print(90>80 or 90>100)
-print(90>80 and 90>100)
-print(90>80 and 90>100 or 90>50)
+# print(90>80 or 90>100)
+# print(90>80 and 90>100)
+# print(90>80 and 90>100 or 90>50)
+
+# username=""
+# banned="anand@1`21"
+# age=17
+# print(username and age<=18)
+# password="12345678"
+# if password =="12345678":
+#     print(True)
+# else:
+#     print(False)
+
+    # password="12345678"
+    # print(any([username or age or password]))
+# print(banned and age<=18 and password)
